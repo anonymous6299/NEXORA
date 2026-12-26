@@ -12,9 +12,9 @@ const Contact = () => {
       <div className="w-140">
         {/* text */}
         <div>
-          <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">contact the project team</p>
-          <p className="font-display text-6xl font-semibold leading-tight mb-6">Questions, feedback, or academic review.</p>
-          <p className="text-lg w-120 text-gray-500 font-light text-justify">This page supports communication related to NEXORA's seventh-semester minor project, including faculty review, usability feedback, technical discussion, and future development suggestions.</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">get in touch</p>
+          <p className="font-display text-6xl font-semibold leading-tight mb-6">Questions, feedback or ideas?</p>
+          <p className="text-lg w-120 text-gray-500 font-light text-justify">Have a question about NEXORA, want to share feedback or interested in discussing the platform? I'd be happy to hear from you.</p>
         </div>
 
         {/* separator */}
@@ -36,14 +36,14 @@ const Contact = () => {
       </div>
 
       {/* middle sep */}
-      <div className="h-170 border-l border-gray-200 ml-20 mr-10"></div>
+      <div className="h-160 border-l border-gray-200 ml-20 mr-10"></div>
 
       {/* right section */}
       <div>
         {/* text */}
         <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">direct contact</p>
         <p className="font-display text-3xl font-semibold leading-tight mb-6">Connect with the project.</p>
-        <p className="text-sm text-gray-500 leading-relaxed mb-8 w-116">For project discussions, source-code review, or academic feedback, use the direct channels below.</p>
+        <p className="text-sm text-gray-500 leading-relaxed mb-8 w-116">For general enquiries, techniacl discussions or feedback, use the direct channels below.</p>
 
         <hr />
 

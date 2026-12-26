@@ -11,7 +11,7 @@ const AboutSection = () => {
       {/* small desc */}
       <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">About the project</p>
       {/* main text */}
-      <p className="font-display text-3xl font-semibold leading-tight mb-6">Built as a university minor project</p>
+      <p className="font-display text-3xl font-semibold leading-tight mb-6">A more thoughtful way to stay informed</p>
 
 
       <div className="space-y-5 text-base text-gray-600 leading-8 text-justify">
@@ -45,46 +45,22 @@ const AboutSection = () => {
 }
 
 
-// academic profile
-const AcadProfile = () => {
-  return (
-    <div className="my-16">
-      {/* small desc */}
-      <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">academic profile</p>
-      {/* main text */}
-      <p className="font-display text-3xl font-semibold leading-tight mb-10 border-b pb-5">Student details</p>
-
-      {/* details grid */}
-      <div className="grid grid-cols-3 grid-rows-3 border-t border-l border-gray-200">
-        {
-          DATA.data.map((ele, pos) => {
-            return <div className="border-r border-b border-gray-200 p-5" key={pos}>
-              <p className="text-xs text-gray-400 uppercase tracking-wider mb-3">{Object.keys(ele)}</p>
-              <p className="text-base font-medium text-gray-900">{ele[Object.keys(ele)]}</p>
-            </div>
-          })
-        }
-      </div>
-    </div>
-  )
-}
-
 // component
 const About = () => {
 
   return (
 
     // parent
-    <div className="px-40">
+    <div className="px-40 my-16">
 
       {/* initial text */}
-      <div className="mt-16">
+      <div>
         {/* small desc */}
-        <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">seventh semester minor project</p>
+        <p className="text-xs uppercase tracking-[0.2em] text-gray-400 mb-4 font-semibold">personalized news  platform</p>
         {/* main text */}
         <p className="font-display text-6xl font-semibold leading-tight mb-6 w-180">Information should feel considered, not overwhelming.</p>
         {/* sub text */}
-        <p className="text-xl w-200 text-gray-500 font-light">NEXORA is an academic exploration of personalized news discovery, focused reading, and thoughtful knowledge retention in one minimal interface.</p>
+        <p className="text-xl w-200 text-gray-500 font-light">NEXORA is a personalized news platform designed to make discovering, reading and organizing information a more focused experience.</p>
       </div>
 
 
@@ -96,10 +72,6 @@ const About = () => {
 
       {/* about section */}
       <AboutSection />
-
-
-      {/* acad. profile */}
-      <AcadProfile />
 
 
     </div>

@@ -53,7 +53,11 @@ const NewsCard = ({ className, icons, news, isLast, size, isReadLater, isAvailOf
                     {/*  title */}
                     <p className={`font-display text-gray-900 hover:text-gray-600 font-semibold ${size === "xs" ? "" : "text-lg"}`}>{size === "xs" ? news?.webTitle.slice(0, 55) + " ..." : news?.webTitle}</p>
                     {/* desc */}
-                    <p className={`text-sm text-gray-500 ${size === "xs" || size === "s" ? "hidden" : ""}`}>{news?.fields?.trailText ? news?.fields?.trailText.length > 147 ? news?.fields?.trailText?.slice(0, 147) + " ..." : news?.fields?.trailText + "." : ""}</p>
+                    <p 
+                    className={`text-sm text-gray-500 ${size === "xs" || size === "s" ? "hidden" : ""}`}
+                    dangerouslySetInnerHTML={{ __html: news?.fields?.trailText ? news?.fields?.trailText.length > 147 ? news?.fields?.trailText?.slice(0, 147) + " ..." : news?.fields?.trailText + "." : "" }} 
+                    >
+                    </p>
 
 
                     {/* bottom section */}
