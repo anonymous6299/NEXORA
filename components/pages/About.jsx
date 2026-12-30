@@ -36,7 +36,7 @@ const AboutSection = () => {
         {
           DATA.projectFocus.map((ele, pos) => {
 
-            return <div className="flex justify-start items-center w-full space-x-5 border-b border-gray-100 py-5"><p className="text-xs text-gray-300">0{pos + 1}</p> <p key={pos} className="text-sm font-medium text-gray-800">{ele}</p></div>
+            return <div className="flex justify-start items-center w-full space-x-5 border-b border-gray-100 py-5" key={pos}><p className="text-xs text-gray-300">0{pos + 1}</p> <p className="text-sm font-medium text-gray-800">{ele}</p></div>
           })
         }
       </div>

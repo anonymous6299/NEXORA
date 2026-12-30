@@ -43,17 +43,7 @@ const DATA = {
   // static data-about page
   aboutContent: ["NEXORA is designed to make everyday news consumption more focused, accessible and personalized. It brings together news discovery, organized reading and personal knowledge management in a minimal interface. With flexible topic, date, language and country filters, readers can explore content that aligns with their interests and preferences.", "The platform offers a complete reading experience, from discovering relevant stories and exploring individual articles to saving content for later or offline access and recording personal notes. It also focuses on practical usability through features such as pagination, loading feedback, clear empty states and helpful error handling, ensuring a consistent and seamless experience."],
   projectFocus: ["Personalized discovery", "Distraction-free reading", "Offline accessibility", "Personal knowledge capture"],
-  data: [
-    { "student name": "Gaurav Joshi" },
-    { "enrollment number": "02615612723" },
-    { "section": "F - 15" },
-    { "programme": "Bachelor of Technology" },
-    { "branch": "Computer Science & Technology" },
-    { "semester": "VII Semester" },
-    { "academic session": "2026 — 2027" },
-    { "university": "GGSIPU" },
-    { "project title": "NEXORA — Personalized Information Discovery & Reading Platform" },
-  ],
+  
 
 
 
