@@ -17,12 +17,9 @@ React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Heroicons, FreeNewsAPI, OpenRou
 - [NEXORA - Primary Deployment](https://nexora-orcin-xi.vercel.app/)
 - [NEXORA - Alternative Deployment](https://nexora-anonymous-projects-420743fe.vercel.app/)
 
-## Student Details
-- **Name:** Gaurav Joshi
-- **Enrollment No.:** 02615612723
-- **Course:** B.Tech – CST
-- **Semester:** 7th
-- **University:** GGSIPU
+## .env Variables
+VITE_API_KEY_OPEN_ROUTER="<open router api key>"
+VITE_API_KEY_GUARDIAN="<guardian api key>"
 
 ## Future Scope
 Reading analytics, timed reading challenges, leaderboards and a personalized dashboard.
