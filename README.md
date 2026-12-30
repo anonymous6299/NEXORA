@@ -18,8 +18,8 @@ React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Heroicons, FreeNewsAPI, OpenRou
 - [NEXORA - Alternative Deployment](https://nexora-anonymous-projects-420743fe.vercel.app/)
 
 ## .env Variables
-VITE_API_KEY_OPEN_ROUTER="<open router api key>"
-VITE_API_KEY_GUARDIAN="<guardian api key>"
+VITE_API_KEY_OPEN_ROUTER="<openrouter_api_key>"
+VITE_API_KEY_GUARDIAN="<guardian_api_key>"
 
 ## Future Scope
 Reading analytics, timed reading challenges, leaderboards and a personalized dashboard.
